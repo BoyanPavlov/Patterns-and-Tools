@@ -3,5 +3,5 @@ plugins {
 }
 
 application {
-    mainClass.set("com.example.tools.manualdi.Main")
+    mainClass.set("org.example.Main")
 }
