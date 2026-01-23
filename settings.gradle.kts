@@ -1,3 +1,4 @@
 rootProject.name = "PatternsAndTools"
 
-include(":tools:manual-di")
+include(":Tools:manual-di")
+include(":Patterns:abstract_factory")

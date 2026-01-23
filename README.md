@@ -35,3 +35,5 @@ This is a Gradle-based project. To build and run:
 
 This repository will continue to grow with additional patterns and tools as they are implemented.
 
+
+
