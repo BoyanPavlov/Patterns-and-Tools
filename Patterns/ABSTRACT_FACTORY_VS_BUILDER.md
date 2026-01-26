@@ -192,3 +192,4 @@ Do you need MULTIPLE related objects that must work together?
 - **Abstract Factory** = "Give me a compatible set of objects"
 - **Builder** = "Help me build this one complex object step by step"
 
+
